@@ -20,6 +20,8 @@ import portfolio2 from '../assets/portfolio-2.jpeg';
 import xmasPeace from '../assets/christmas-2026/aura-christmas-group-peace.jpg';
 import xmasCandid from '../assets/christmas-2026/aura-christmas-candid.jpg';
 import xmasCakes from '../assets/christmas-2026/aura-christmas-cakes.jpg';
+import xmasAuraCake from '../assets/christmas-2026/aura-christmas-custom-cake.jpg';
+import xmasPortrait from '../assets/christmas-2026/aura-christmas-group-portrait.jpg';
 import founderImg from '../assets/auraacademiafounder.jpeg';
 import doctorateStage from '../assets/awards/dr-ishvarya-honorary-doctorate-stage.jpg';
 import doctorateSolo from '../assets/awards/dr-ishvarya-honorary-doctorate-solo.jpg';
@@ -652,11 +654,13 @@ const Home = () => {
                         </p>
                     </div>
 
-                    <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
+                    <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-5">
                         {[
                             { src: xmasPeace, alt: 'Aura Academia students and teachers at the Christmas and New Year 2027 celebration', cls: 'col-span-2 lg:row-span-2 aspect-[4/3] lg:aspect-auto', pos: '50% 75%' },
-                            { src: xmasCakes, alt: 'Merry Christmas and Happy New Year 2027 cakes at Aura Academia', cls: 'aspect-square lg:aspect-[4/3]', pos: '50% 62%' },
-                            { src: xmasCandid, alt: 'Students and teachers sharing a fun moment at the Aura Academia Christmas celebration', cls: 'aspect-square lg:aspect-[4/3]', pos: '45% 60%' },
+                            { src: xmasCakes, alt: 'Merry Christmas and Happy New Year 2027 cakes at Aura Academia', cls: 'aspect-square', pos: '50% 62%' },
+                            { src: xmasAuraCake, alt: 'Aura Academia Merry Christmas cake with red and green icing', cls: 'aspect-square', pos: '50% 50%' },
+                            { src: xmasCandid, alt: 'Students and teachers sharing a fun moment at the Aura Academia Christmas celebration', cls: 'aspect-square', pos: '45% 60%' },
+                            { src: xmasPortrait, alt: 'Aura Academia students and teachers together at the Christmas celebration', cls: 'aspect-square', pos: '50% 60%' },
                         ].map((p) => (
                             <Link key={p.src} to="/gallery" aria-label={`${p.alt} (open gallery)`} className={`group relative block overflow-hidden rounded-3xl shadow-md ${p.cls}`}>
                                 <img src={p.src} alt={p.alt} loading="lazy" className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" style={{ objectPosition: p.pos }} />

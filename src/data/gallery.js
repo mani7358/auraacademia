@@ -1,5 +1,6 @@
 import xmasPeace from '../assets/christmas-2026/aura-christmas-group-peace.jpg';
 import xmasCakes from '../assets/christmas-2026/aura-christmas-cakes.jpg';
+import xmasAuraCake from '../assets/christmas-2026/aura-christmas-custom-cake.jpg';
 import xmasPortrait from '../assets/christmas-2026/aura-christmas-group-portrait.jpg';
 import xmasCandid from '../assets/christmas-2026/aura-christmas-candid.jpg';
 import xmasCheer from '../assets/christmas-2026/aura-christmas-group-cheer.jpg';
@@ -33,6 +34,13 @@ const galleryData = [
         id: 'christmas-2026-2',
         src: xmasCakes,
         alt: 'Merry Christmas and Happy New Year 2027 cakes at the Aura Academia celebration',
+        type: 'image',
+        category: 'events',
+    },
+    {
+        id: 'christmas-2026-7',
+        src: xmasAuraCake,
+        alt: 'Aura Academia Merry Christmas cake with red and green icing',
         type: 'image',
         category: 'events',
     },
