@@ -4,7 +4,6 @@ import xmasPortrait from '../assets/christmas-2026/aura-christmas-group-portrait
 import xmasCandid from '../assets/christmas-2026/aura-christmas-candid.jpg';
 import xmasCheer from '../assets/christmas-2026/aura-christmas-group-cheer.jpg';
 import xmasWide from '../assets/christmas-2026/aura-christmas-group-wide.jpg';
-import xmasClassroom from '../assets/christmas-2026/aura-christmas-group-classroom.jpg';
 import awardPortrait from '../assets/awards/dr-ishvarya-honorary-doctorate-portrait.jpg';
 import awardStage from '../assets/awards/dr-ishvarya-honorary-doctorate-stage.jpg';
 import awardCeremony from '../assets/awards/honorary-doctorate-ceremony-feda.jpg';
@@ -62,13 +61,6 @@ const galleryData = [
         id: 'christmas-2026-6',
         src: xmasWide,
         alt: 'The Aura Academia family at the Christmas and New Year celebration',
-        type: 'image',
-        category: 'events',
-    },
-    {
-        id: 'christmas-2026-7',
-        src: xmasClassroom,
-        alt: 'Aura Academia students and teachers in the classroom on Christmas celebration day',
         type: 'image',
         category: 'events',
     },
