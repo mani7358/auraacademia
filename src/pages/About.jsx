@@ -1,3 +1,4 @@
+import auraFamily from '../assets/christmas-2026/aura-christmas-group-wide.jpg';
 import React, { useEffect, useRef } from 'react';
 import { motion } from 'framer-motion';
 import gsap from 'gsap';
@@ -151,6 +152,19 @@ const About = () => {
                             </div>
                         </div>
                     </div>
+                </div>
+            </section>
+
+            {/* ── Aura family photo ─────────────────────────── */}
+            <section className="pb-20 bg-white fade-up-section">
+                <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+                    <figure className="relative overflow-hidden rounded-3xl shadow-xl">
+                        <img src={auraFamily} alt="Aura Academia students and teachers at the Christmas and New Year celebration" loading="lazy" className="w-full aspect-[4/3] sm:aspect-video lg:aspect-[21/10] object-cover" style={{ objectPosition: '50% 80%' }} />
+                        <figcaption className="bg-[#0A1628] px-6 py-4 text-center">
+                            <span className="block text-white font-bold text-lg">The Aura Family</span>
+                            <span className="block text-emerald-300 text-sm">Students and teachers at our Christmas &amp; New Year celebration</span>
+                        </figcaption>
+                    </figure>
                 </div>
             </section>
 

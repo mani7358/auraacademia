@@ -1,3 +1,10 @@
+import xmasPeace from '../assets/christmas-2026/aura-christmas-group-peace.jpg';
+import xmasCakes from '../assets/christmas-2026/aura-christmas-cakes.jpg';
+import xmasPortrait from '../assets/christmas-2026/aura-christmas-group-portrait.jpg';
+import xmasCandid from '../assets/christmas-2026/aura-christmas-candid.jpg';
+import xmasCheer from '../assets/christmas-2026/aura-christmas-group-cheer.jpg';
+import xmasWide from '../assets/christmas-2026/aura-christmas-group-wide.jpg';
+import xmasClassroom from '../assets/christmas-2026/aura-christmas-group-classroom.jpg';
 import awardPortrait from '../assets/awards/dr-ishvarya-honorary-doctorate-portrait.jpg';
 import awardStage from '../assets/awards/dr-ishvarya-honorary-doctorate-stage.jpg';
 import awardCeremony from '../assets/awards/honorary-doctorate-ceremony-feda.jpg';
@@ -16,6 +23,55 @@ import gallery5 from '../assets/gallery-5.jpeg';
 import gallery6 from '../assets/gallery-6.jpeg';
 
 const galleryData = [
+    {
+        id: 'christmas-2026-1',
+        src: xmasPeace,
+        alt: 'Christmas and New Year 2027 celebration at Aura Academia with students and teachers',
+        type: 'image',
+        category: 'events',
+    },
+    {
+        id: 'christmas-2026-2',
+        src: xmasCakes,
+        alt: 'Merry Christmas and Happy New Year 2027 cakes at the Aura Academia celebration',
+        type: 'image',
+        category: 'events',
+    },
+    {
+        id: 'christmas-2026-3',
+        src: xmasPortrait,
+        alt: 'Aura Academia students and teachers together at the Christmas celebration',
+        type: 'image',
+        category: 'events',
+    },
+    {
+        id: 'christmas-2026-4',
+        src: xmasCandid,
+        alt: 'Fun moments with students and teachers at the Aura Academia Christmas celebration',
+        type: 'image',
+        category: 'events',
+    },
+    {
+        id: 'christmas-2026-5',
+        src: xmasCheer,
+        alt: 'Students and teachers cheering at the Aura Academia Christmas celebration',
+        type: 'image',
+        category: 'events',
+    },
+    {
+        id: 'christmas-2026-6',
+        src: xmasWide,
+        alt: 'The Aura Academia family at the Christmas and New Year celebration',
+        type: 'image',
+        category: 'events',
+    },
+    {
+        id: 'christmas-2026-7',
+        src: xmasClassroom,
+        alt: 'Aura Academia students and teachers in the classroom on Christmas celebration day',
+        type: 'image',
+        category: 'events',
+    },
     {
         id: 'award-doctorate-stage',
         src: awardStage,

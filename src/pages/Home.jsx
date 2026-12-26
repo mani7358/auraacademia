@@ -17,6 +17,9 @@ import ShinyText from '../components/text/ShinyText';
 
 import portfolio1 from '../assets/portfolio-1.jpeg';
 import portfolio2 from '../assets/portfolio-2.jpeg';
+import xmasPeace from '../assets/christmas-2026/aura-christmas-group-peace.jpg';
+import xmasCandid from '../assets/christmas-2026/aura-christmas-candid.jpg';
+import xmasCakes from '../assets/christmas-2026/aura-christmas-cakes.jpg';
 import founderImg from '../assets/auraacademiafounder.jpeg';
 import doctorateStage from '../assets/awards/dr-ishvarya-honorary-doctorate-stage.jpg';
 import doctorateSolo from '../assets/awards/dr-ishvarya-honorary-doctorate-solo.jpg';
@@ -631,6 +634,44 @@ const Home = () => {
                                 </motion.div>
                             ))}
                         </div>
+                    </div>
+                </div>
+            </section>
+
+            {/* 6.5 LIFE AT AURA ─────────────────────────────────── */}
+            <section className="py-24 bg-white fade-up-section overflow-hidden">
+                <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+                    <div className="text-center mb-12">
+                        <span className="text-emerald-600 font-bold text-xs uppercase tracking-widest">Life at Aura</span>
+                        <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-[#0A1628] mt-3 mb-4" style={{ letterSpacing: '-0.02em' }}>
+                            Christmas &amp; New Year{' '}
+                            <ShinyText text="Celebration" color="#059669" shineColor="#60A5FA" speed={3} spread={120} />
+                        </h2>
+                        <p className="text-gray-500 max-w-2xl mx-auto text-lg leading-relaxed">
+                            Our students and teachers came together to celebrate the season and welcome 2027.
+                        </p>
+                    </div>
+
+                    <div className="grid grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5">
+                        {[
+                            { src: xmasPeace, alt: 'Aura Academia students and teachers at the Christmas and New Year 2027 celebration', cls: 'col-span-2 lg:row-span-2 aspect-[4/3] lg:aspect-auto', pos: '50% 75%' },
+                            { src: xmasCakes, alt: 'Merry Christmas and Happy New Year 2027 cakes at Aura Academia', cls: 'aspect-square lg:aspect-[4/3]', pos: '50% 62%' },
+                            { src: xmasCandid, alt: 'Students and teachers sharing a fun moment at the Aura Academia Christmas celebration', cls: 'aspect-square lg:aspect-[4/3]', pos: '45% 60%' },
+                        ].map((p) => (
+                            <Link key={p.src} to="/gallery" aria-label={`${p.alt} (open gallery)`} className={`group relative block overflow-hidden rounded-3xl shadow-md ${p.cls}`}>
+                                <img src={p.src} alt={p.alt} loading="lazy" className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" style={{ objectPosition: p.pos }} />
+                            </Link>
+                        ))}
+                    </div>
+
+                    <div className="text-center mt-10">
+                        <Link
+                            to="/gallery"
+                            className="inline-flex items-center gap-2 bg-white border-2 border-gray-200 hover:border-emerald-400 text-gray-700 hover:text-emerald-600 px-7 py-3.5 rounded-full font-bold text-sm transition-all duration-300 shadow-sm hover:shadow-md hover:-translate-y-0.5 group"
+                        >
+                            View All Photos
+                            <ArrowRight size={15} className="group-hover:translate-x-1 transition-transform" />
+                        </Link>
                     </div>
                 </div>
             </section>
